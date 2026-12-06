@@ -2,6 +2,8 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that hands your latest screenshots to Claude with one command.
 
+![Example session: the user types /shots 3, Claude runs the script, reads the three newest screenshots and replies "Loaded 3"](docs/demo.svg)
+
 Take a screenshot, type `/shots`, and Claude is looking at it. No opening the file manager, no hunting for the newest file, no dragging or pasting paths.
 
 ```

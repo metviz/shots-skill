@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Example /shots session in Claude Code</title>
+  <desc id="d">The user types /shots 3. Claude runs the bundled script, which prints the three newest screenshot paths, reads the three images, and replies "Loaded 3". The user then asks a question about them.</desc>
+  <rect width="860" height="400" rx="10" fill="#16181d"/>
+  <rect width="860" height="38" rx="10" fill="#22252c"/>
+  <rect y="28" width="860" height="10" fill="#22252c"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="19" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="19" r="6" fill="#28c840"/>
+  <text x="430" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b919c">claude</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="28" y="78" fill="#8b919c">&gt; <tspan fill="#f2f4f8" font-weight="bold">/shots 3</tspan></text>
+
+    <circle cx="33" cy="117" r="4.5" fill="#28c840"/>
+    <text x="48" y="122" fill="#f2f4f8"><tspan font-weight="bold">Bash</tspan><tspan fill="#8b919c">(bash scripts/latest.sh 3)</tspan></text>
+    <text x="48" y="146" fill="#8b919c">~/Pictures/Screenshots/Screenshot from 2026-12-06 09-16-44.png</text>
+    <text x="48" y="168" fill="#8b919c">~/Pictures/Screenshots/Screenshot from 2026-12-06 08-58-38.png</text>
+    <text x="48" y="190" fill="#8b919c">~/Pictures/Screenshots/Screenshot from 2026-12-06 08-55-09.png</text>
+
+    <circle cx="33" cy="225" r="4.5" fill="#28c840"/>
+    <text x="48" y="230" fill="#f2f4f8"><tspan font-weight="bold">Read</tspan><tspan fill="#8b919c">(3 images)</tspan></text>
+
+    <circle cx="33" cy="265" r="4.5" fill="#f2f4f8"/>
+    <text x="48" y="270" fill="#f2f4f8">Loaded 3: 09-16-44, 08-58-38, 08-55-09</text>
+
+    <line x1="28" y1="300" x2="832" y2="300" stroke="#2e323b"/>
+    <text x="28" y="334" fill="#8b919c">&gt; <tspan fill="#f2f4f8">the newest one is after my change. did the spacing get worse?</tspan></text>
+    <rect x="28" y="352" width="9" height="18" fill="#8b919c"/>
+  </g>
+</svg>
